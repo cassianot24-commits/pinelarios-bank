@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banco de Pinelarios City</title>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1f2933, #111827);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e5e7eb;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: #0f172a;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+    .header p {
+      margin: 6px 0 0;
+      font-size: 14px;
+      color: #9ca3af;
+    }
+    .info {
+      background: #020617;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    .row span.label { color: #9ca3af; }
+    .row span.value { font-weight: bold; }
+    .balance {
+      text-align: center;
+      padding: 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #111827, #020617);
+      border: 1px solid #1f2937;
+    }
+    .balance h2 {
+      margin: 0;
+      font-size: 16px;
+      color: #9ca3af;
+    }
+    .balance p {
+      margin: 10px 0 0;
+      font-size: 36px;
+      font-weight: bold;
+      color: #ef4444;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h1>Banco de Pinelarios City</h1>
+      <p>Conta Bancária Digital</p>
+    </div><div class="info">
+  <div class="row">
+    <span class="label">Titular</span>
+    <span class="value">Leandrão</span>
+  </div>
+  <div class="row">
+    <span class="label">Cidade</span>
+    <span class="value">Pinelarios City</span>
+  </div>
+  <div class="row">
+    <span class="label">Tipo de Conta</span>
+    <span class="value">Conta Corrente</span>
+  </div>
+  <div class="row">
+    <span class="label">Status</span>
+    <span class="value">Ativa</span>
+  </div>
+</div>
+
+<div class="balance">
+  <h2>Saldo Atual</h2>
+  <p>R$ 0,00</p>
+</div>
+
+<div class="footer">
+  © Pinelarios City Bank — Todos os direitos reservados
+</div>
+
+  </div>
+</body>
+</html>
